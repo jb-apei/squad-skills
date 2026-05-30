@@ -1,68 +1,288 @@
 {
   "version": "1",
-  "updated": "2026-05-28",
-  "owner": "luckyjohnb",
-  "description": "Personal Squad skills marketplace",
+  "updated": "2026-05-30",
+  "owner": "jb-apei",
+  "repo": "squad-skills",
   "skills": [
+    {
+      "name": "agent-collaboration",
+      "description": "Standard collaboration patterns for all squad agents — worktree awareness, decisions, cross-agent communication",
+      "domain": "team-workflow",
+      "confidence": "high",
+      "path": "skills/agent-collaboration/SKILL.md"
+    },
     {
       "name": "agent-conduct",
       "description": "Shared hard rules enforced across all squad agents",
       "domain": "team-governance",
-      "confidence": "high"
+      "confidence": "high",
+      "path": "skills/agent-conduct/SKILL.md"
+    },
+    {
+      "name": "architectural-proposals",
+      "description": "How to write comprehensive architectural proposals that drive alignment before code is written",
+      "domain": "architecture, product-direction",
+      "confidence": "high",
+      "path": "skills/architectural-proposals/SKILL.md"
+    },
+    {
+      "name": "ci-validation-gates",
+      "description": "Defensive CI/CD patterns: semver validation, token checks, retry logic, draft detection — earned from v0.8.22",
+      "domain": "ci-cd",
+      "confidence": "high",
+      "path": "skills/ci-validation-gates/SKILL.md"
+    },
+    {
+      "name": "cli-wiring",
+      "description": "Squad skill: cli-wiring",
+      "domain": "general",
+      "confidence": "medium",
+      "path": "skills/cli-wiring/SKILL.md"
+    },
+    {
+      "name": "client-compatibility",
+      "description": "Platform detection and adaptive spawning for CLI vs VS Code vs other surfaces",
+      "domain": "orchestration",
+      "confidence": "high",
+      "path": "skills/client-compatibility/SKILL.md"
+    },
+    {
+      "name": "cross-machine-coordination",
+      "description": "Squad skill: cross-machine-coordination",
+      "domain": "general",
+      "confidence": "medium",
+      "path": "skills/cross-machine-coordination/SKILL.md"
+    },
+    {
+      "name": "cross-squad",
+      "description": "Coordinating work across multiple Squad instances",
+      "domain": "orchestration",
+      "confidence": "medium",
+      "path": "skills/cross-squad/SKILL.md"
+    },
+    {
+      "name": "distributed-mesh",
+      "description": "How to coordinate with squads on different machines using git as transport",
+      "domain": "distributed-coordination",
+      "confidence": "high",
+      "path": "skills/distributed-mesh/SKILL.md"
     },
     {
       "name": "docs-standards",
       "description": "Microsoft Style Guide + Squad-specific documentation patterns",
       "domain": "documentation",
-      "confidence": "high"
+      "confidence": "high",
+      "path": "skills/docs-standards/SKILL.md"
+    },
+    {
+      "name": "economy-mode",
+      "description": "Shifts Layer 3 model selection to cost-optimized alternatives when economy mode is active.",
+      "domain": "model-selection",
+      "confidence": "low",
+      "path": "skills/economy-mode/SKILL.md"
     },
     {
       "name": "error-recovery",
-      "description": "Standard recovery patterns for all squad agents. When something fails, adapt — don",
+      "description": "Standard recovery patterns for all squad agents. When something fails, adapt — don't just report the failure.",
       "domain": "reliability, agent-coordination",
-      "confidence": "high"
+      "confidence": "high",
+      "path": "skills/error-recovery/SKILL.md"
+    },
+    {
+      "name": "external-comms",
+      "description": "PAO workflow for scanning, drafting, and presenting community responses with human review gate",
+      "domain": "community, communication, workflow",
+      "confidence": "low",
+      "path": "skills/external-comms/SKILL.md"
+    },
+    {
+      "name": "gh-auth-isolation",
+      "description": "Safely manage multiple GitHub identities (EMU + personal) in agent workflows",
+      "domain": "security, github-integration, authentication, multi-account",
+      "confidence": "high",
+      "path": "skills/gh-auth-isolation/SKILL.md"
     },
     {
       "name": "git-workflow",
       "description": "Squad branching model: dev-first workflow with insiders preview channel",
       "domain": "version-control",
-      "confidence": "high"
+      "confidence": "high",
+      "path": "skills/git-workflow/SKILL.md"
+    },
+    {
+      "name": "github-multi-account",
+      "description": "Detect and set up account-locked gh aliases for multi-account GitHub. The AI reads this skill, detects accounts, asks the user which is personal/work, and runs the setup automatically.",
+      "domain": "general",
+      "confidence": "high",
+      "path": "skills/github-multi-account/SKILL.md"
     },
     {
       "name": "history-hygiene",
       "description": "Record final outcomes to history.md, not intermediate requests or reversed decisions",
       "domain": "documentation, team-collaboration",
-      "confidence": "high"
+      "confidence": "high",
+      "path": "skills/history-hygiene/SKILL.md"
+    },
+    {
+      "name": "humanizer",
+      "description": "Tone enforcement patterns for external-facing community responses",
+      "domain": "communication, tone, community",
+      "confidence": "low",
+      "path": "skills/humanizer/SKILL.md"
+    },
+    {
+      "name": "init-mode",
+      "description": "Team initialization flow (Phase 1 proposal + Phase 2 creation)",
+      "domain": "orchestration",
+      "confidence": "high",
+      "path": "skills/init-mode/SKILL.md"
+    },
+    {
+      "name": "iterative-retrieval",
+      "description": "Max-3-cycle protocol for agent sub-tasks with WHY context and coordinator validation. Use when spawning sub-agents to complete scoped work.",
+      "domain": "agent-coordination",
+      "confidence": "high",
+      "path": "skills/iterative-retrieval/SKILL.md"
+    },
+    {
+      "name": "model-selection",
+      "description": "Squad skill: model-selection",
+      "domain": "general",
+      "confidence": "medium",
+      "path": "skills/model-selection/SKILL.md"
+    },
+    {
+      "name": "nap",
+      "description": "Squad skill: nap",
+      "domain": "general",
+      "confidence": "medium",
+      "path": "skills/nap/SKILL.md"
+    },
+    {
+      "name": "notification-routing",
+      "description": "Route agent notifications to specific channels by type — prevent alert fatigue from single-channel flooding",
+      "domain": "communication",
+      "confidence": "high",
+      "path": "skills/notification-routing/SKILL.md"
+    },
+    {
+      "name": "personal-squad",
+      "description": "Squad skill: personal-squad",
+      "domain": "general",
+      "confidence": "medium",
+      "path": "skills/personal-squad/SKILL.md"
+    },
+    {
+      "name": "pr-review-response",
+      "description": "Teaches agents to reply to PR review comment threads after fixing issues, making resolutions traceable",
+      "domain": "pull-requests, code-review, traceability",
+      "confidence": "low",
+      "path": "skills/pr-review-response/SKILL.md"
+    },
+    {
+      "name": "pr-screenshots",
+      "description": "Capture Playwright screenshots and embed them in GitHub PR descriptions",
+      "domain": "pull-requests, visual-review, docs, testing",
+      "confidence": "high",
+      "path": "skills/pr-screenshots/SKILL.md"
+    },
+    {
+      "name": "project-conventions",
+      "description": "Core conventions and patterns for this codebase",
+      "domain": "project-conventions",
+      "confidence": "medium",
+      "path": "skills/project-conventions/SKILL.md"
+    },
+    {
+      "name": "ralph-two-pass-scan",
+      "description": "Squad skill: ralph-two-pass-scan",
+      "domain": "work-monitoring",
+      "confidence": "high",
+      "path": "skills/ralph-two-pass-scan/SKILL.md"
+    },
+    {
+      "name": "reflect",
+      "description": "Learning capture system that extracts HIGH/MED/LOW confidence patterns from conversations to prevent repeating mistakes. Use after user corrections (",
+      "domain": "team-memory, learning",
+      "confidence": "high",
+      "path": "skills/reflect/SKILL.md"
+    },
+    {
+      "name": "release-process",
+      "description": "Squad skill: release-process",
+      "domain": "general",
+      "confidence": "medium",
+      "path": "skills/release-process/SKILL.md"
+    },
+    {
+      "name": "reskill",
+      "description": "Team-wide charter and history optimization through skill extraction",
+      "domain": "team-optimization",
+      "confidence": "high",
+      "path": "skills/reskill/SKILL.md"
+    },
+    {
+      "name": "retro-enforcement",
+      "description": "Squad skill: retro-enforcement",
+      "domain": "general",
+      "confidence": "medium",
+      "path": "skills/retro-enforcement/SKILL.md"
     },
     {
       "name": "reviewer-protocol",
       "description": "Reviewer rejection workflow and strict lockout semantics",
       "domain": "orchestration",
-      "confidence": "high"
+      "confidence": "high",
+      "path": "skills/reviewer-protocol/SKILL.md"
     },
     {
       "name": "secret-handling",
       "description": "Never read .env files or write secrets to .squad/ committed files",
       "domain": "security, file-operations, team-collaboration",
-      "confidence": "high"
+      "confidence": "high",
+      "path": "skills/secret-handling/SKILL.md"
+    },
+    {
+      "name": "session-recovery",
+      "description": "Find and resume interrupted Copilot CLI sessions using session_store queries",
+      "domain": "workflow-recovery",
+      "confidence": "high",
+      "path": "skills/session-recovery/SKILL.md"
     },
     {
       "name": "squad-conventions",
       "description": "Core conventions and patterns used in the Squad codebase",
       "domain": "project-conventions",
-      "confidence": "high"
+      "confidence": "high",
+      "path": "skills/squad-conventions/SKILL.md"
     },
     {
       "name": "test-discipline",
       "description": "Update tests when changing APIs — no exceptions",
       "domain": "quality",
-      "confidence": "high"
+      "confidence": "high",
+      "path": "skills/test-discipline/SKILL.md"
+    },
+    {
+      "name": "tiered-memory",
+      "description": "Three-tier agent memory model (hot/cold/wiki) for 20-55% context reduction per spawn",
+      "domain": "memory-management, performance",
+      "confidence": "high",
+      "path": "skills/tiered-memory/SKILL.md"
+    },
+    {
+      "name": "versioning-policy",
+      "description": "Semver versioning rules for Squad SDK and CLI — prevents prerelease version incidents",
+      "domain": "release, versioning, npm, CI",
+      "confidence": "medium",
+      "path": "skills/versioning-policy/SKILL.md"
     },
     {
       "name": "windows-compatibility",
       "description": "Cross-platform path handling and command patterns",
       "domain": "platform",
-      "confidence": "high"
+      "confidence": "high",
+      "path": "skills/windows-compatibility/SKILL.md"
     }
   ]
 }
